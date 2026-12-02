@@ -64,6 +64,15 @@
       if (!entry.isIntersecting) return;
       const el = entry.target;
       el.classList.add('in');
+      // Once revealed, drop the reveal styles so the element's own transitions
+      // (hover lift, etc.) run without the stagger delay.
+      const done = e => {
+        if (e.target !== el) return; // ignore transitions bubbling from children
+        el.removeEventListener('transitionend', done);
+        el.classList.remove('reveal', 'in');
+        el.style.removeProperty('--d');
+      };
+      el.addEventListener('transitionend', done);
       $$('[data-count]', el).forEach(animateCount);
       if (el.id === 'bars') $$('.bar', el).forEach(b => { b.style.width = b.dataset.w + '%'; });
       obs.unobserve(el);

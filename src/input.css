@@ -127,6 +127,88 @@
   }
 }
 
+/* ---------- Project cards with visual previews ---------- */
+@layer components {
+  .project {
+    @apply relative flex flex-col overflow-hidden rounded-3xl border border-line bg-white shadow-[0_6px_24px_-14px_rgba(15,29,64,.18)] transition duration-300 hover:-translate-y-1.5 hover:border-brand-primary/30 hover:shadow-[0_28px_60px_-28px_rgba(34,68,162,.45)];
+  }
+  .project-shot {
+    @apply relative m-0 aspect-[16/11] overflow-hidden bg-ink-600;
+  }
+  .project-shot::after {
+    content: "";
+    @apply pointer-events-none absolute inset-0;
+    background: linear-gradient(to top, rgba(15, 29, 64, .55), transparent 45%);
+  }
+  .project-img {
+    @apply h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105;
+  }
+  .project-chip {
+    @apply absolute bottom-3 start-3 z-10 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold text-brand-primary shadow-lg backdrop-blur;
+  }
+}
+
+/* ---------- Accreditation ---------- */
+.accr-bg {
+  background: radial-gradient(600px 400px at 15% 50%, rgba(245, 177, 32, 0.12), transparent 70%), radial-gradient(500px 360px at 85% 20%, rgba(4, 120, 87, 0.07), transparent 70%);
+}
+.accr-highlight { color: #047857; background-image: linear-gradient(transparent 70%, rgba(4, 120, 87, 0.14) 70%); }
+.accr-point { display: flex; gap: .9rem; align-items: flex-start; padding: .9rem 1rem; border-radius: 1rem; background: #f8fafd; border: 1px solid #dde5f3; }
+.accr-check { flex-shrink: 0; display: grid; place-items: center; width: 1.7rem; height: 1.7rem; margin-top: .15rem; border-radius: 999px; background: #047857; color: #fff; }
+.accr-check svg { width: .9rem; height: .9rem; }
+.cert-wrap { position: relative; max-width: 560px; margin-inline: auto; padding: 1rem; }
+.cert-wrap::before { content: ""; position: absolute; inset: 2.2rem -.2rem -.6rem 1.6rem; border-radius: 1.25rem; background: #2244a2; transform: rotate(3deg); opacity: .95; }
+.cert { position: relative; border-radius: 1.1rem; background: #fffdf7; padding: .65rem; box-shadow: 0 30px 60px -30px rgba(15, 29, 64, .55); transform: rotate(-1.5deg); transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.cert-wrap:hover .cert { transform: rotate(0deg) translateY(-4px); }
+.cert-inner { border: 1.5px solid rgba(15, 29, 64, .14); outline: 1px solid rgba(245, 177, 32, .7); outline-offset: -7px; border-radius: .75rem; padding: 1.4rem 1.4rem 1.2rem; text-align: center; }
+@media (min-width: 640px) { .cert-inner { padding: 1.9rem 2.1rem 1.6rem; } }
+.cert-kicker { margin-top: 1.1rem; font-family: "Space Grotesk", monospace; font-size: .7rem; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #2244a2; }
+.cert-name { margin: .35rem 0 .4rem; font-family: Georgia, serif; font-style: italic; font-size: clamp(1.5rem, 4vw, 2.1rem); color: #0f1d40; border-bottom: 1px solid rgba(15, 29, 64, .15); padding-bottom: .35rem; }
+.cert-course { margin-top: .4rem; font-size: clamp(1.05rem, 2.6vw, 1.3rem); font-weight: 700; color: #0f1d40; }
+.cert-meta { margin-top: .35rem; font-family: "Space Grotesk", monospace; font-size: .72rem; color: #5b6782; }
+.cert-sign { flex: 1; text-align: center; }
+.cert-sign span { display: block; height: 1px; background: rgba(15, 29, 64, .3); }
+.cert-sign p { margin-top: .35rem; font-family: "Space Grotesk", monospace; font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: #5b6782; }
+.cert-seal { flex-shrink: 0; width: 74px; height: 74px; filter: drop-shadow(0 6px 10px rgba(217, 169, 19, .45)); }
+.cert-seal svg { width: 100%; height: 100%; animation: sealSpin 30s linear infinite; }
+.cert-tag { position: absolute; top: 0; inset-inline-start: 0; padding: .25rem .6rem; border-radius: .5rem; background: #0f1d40; color: #fff; font-family: "Space Grotesk", monospace; font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; }
+@keyframes sealSpin { to { transform: rotate(360deg); } }
+
+/* ---------- EraaSoft Impact ---------- */
+.impact { background: linear-gradient(160deg, #2b4fc4 0%, #2244a2 45%, #142a6e 100%); }
+.impact-bg {
+  background: radial-gradient(520px 380px at 12% 8%, rgba(245, 177, 32, .22), transparent 70%), radial-gradient(640px 420px at 92% 95%, rgba(18, 181, 203, .2), transparent 70%), radial-gradient(rgba(255, 255, 255, .09) 1px, transparent 1.4px) 0 0 / 22px 22px;
+  -webkit-mask-image: linear-gradient(to bottom, #000, rgba(0, 0, 0, .65));
+  mask-image: linear-gradient(to bottom, #000, rgba(0, 0, 0, .65));
+}
+.impact-kicker { display: inline-flex; align-items: center; gap: .55rem; padding: .35rem .8rem .35rem .6rem; border-radius: 999px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .18); font-family: "Space Grotesk", monospace; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.impact-kicker-dot { width: 8px; height: 8px; border-radius: 99px; background: #f5b120; box-shadow: 0 0 0 4px rgba(245, 177, 32, .25); }
+.impact-title { margin-top: 1.1rem; text-align: right; font-family: "Space Grotesk", sans-serif; font-size: clamp(2.6rem, 7vw, 4.75rem); font-weight: 700; line-height: 1; letter-spacing: -.03em; }
+.impact-title span { color: #f5b120; }
+.impact-stat { display: flex; align-items: center; gap: 1.1rem; padding: 1.2rem 1.4rem; border-radius: 1.25rem; background: rgba(7, 11, 34, .28); border: 1px solid rgba(255, 255, 255, .14); }
+.impact-stat-num { flex-shrink: 0; display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 1rem; background: #f5b120; color: #0f1d40; font-size: 2rem; font-weight: 700; }
+.impact-track { position: relative; display: grid; gap: 1rem; }
+@media (min-width: 640px) { .impact-track { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .impact-track { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.impact-card { position: relative; display: flex; flex-direction: column; padding: 1.25rem 1.2rem 1.3rem; border-radius: 1.25rem; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: transform .35s cubic-bezier(.2,.7,.2,1), background-color .3s, border-color .3s, box-shadow .35s; }
+.impact-card:hover { transform: translateY(-6px); background: rgba(255, 255, 255, .13); border-color: rgba(245, 177, 32, .6); box-shadow: 0 24px 40px -24px rgba(0, 0, 0, .6); }
+.impact-card-final { background: #fff; color: #0f1d40; border-color: #fff; }
+.impact-card-final:hover { background: #fff; }
+.impact-icon { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: .75rem; background: rgba(255, 255, 255, .1); color: #f5b120; }
+.impact-card-final .impact-icon { background: #eef3fc; color: #2244a2; }
+.impact-icon svg { width: 1.2rem; height: 1.2rem; }
+.impact-name { text-align: right; margin-top: 1.25rem; font-size: 1.1rem; font-weight: 700; line-height: 1.35; }
+.impact-text { margin-top: .5rem; font-size: .88rem; line-height: 1.8; color: rgba(255, 255, 255, .75); flex: 1; }
+.impact-card-final .impact-text { color: #5b6782; }
+.impact-out { margin-top: 1rem; align-self: flex-start; padding: .25rem .6rem; border-radius: .5rem; background: rgba(245, 177, 32, .16); color: #ffe08a; font-family: "Space Grotesk", monospace; font-size: .72rem; font-weight: 700; }
+.impact-card-final .impact-out { background: #fdf3d2; color: #7a5b00; }
+.impact-result { display: flex; flex-direction: column; padding: 1.25rem 1.2rem 1.3rem; border-radius: 1.25rem; background: #f5b120; color: #0f1d40; box-shadow: 0 24px 44px -24px rgba(245, 177, 32, .7); }
+.impact-result-icon { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: .8rem; background: #0f1d40; color: #f5b120; }
+.impact-result-icon svg { width: 1.3rem; height: 1.3rem; }
+.impact-result-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; padding: .7rem 1rem; border-radius: .8rem; background: #0f1d40; color: #fff; font-weight: 700; font-size: .92rem; transition: transform .2s, background-color .2s; }
+.impact-result-btn:hover { background: #1a2b5c; transform: translateY(-1px); }
+.impact-result-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
 @layer utilities {
   .text-gradient {
     background: linear-gradient(100deg, #2244a2, #3b6fd8 55%, #6d5bd0);
