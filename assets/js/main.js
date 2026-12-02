@@ -11,16 +11,33 @@
   const SHADOW = 'shadow-[0_10px_30px_-15px_rgba(0,0,0,.6)]';
   let ticking = false;
 
+  // Outcomes roadmap: the road fills and stations light up as the reader scrolls past them
+  const roadmap = $('#roadmapList');
+  const rmNodes = roadmap ? $$('.rm-step', roadmap).map(step => [step, $('.rm-node', step)]) : [];
+  const updateRoadmap = () => {
+    const mark = window.innerHeight * 0.55;
+    const r = roadmap.getBoundingClientRect();
+    if (r.top > window.innerHeight || r.bottom < 0) return; // off-screen: nothing to do
+    const p = Math.min(1, Math.max(0, (mark - r.top) / r.height));
+    roadmap.style.setProperty('--p', p.toFixed(4));
+    rmNodes.forEach(([step, node]) => {
+      const n = node.getBoundingClientRect();
+      step.classList.toggle('reached', n.top + n.height / 2 < mark);
+    });
+  };
+
   const onScroll = () => {
     const y = window.scrollY;
     const max = document.documentElement.scrollHeight - window.innerHeight;
     progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
     header.classList.toggle(SHADOW, y > 10);
+    if (roadmap) updateRoadmap();
     ticking = false;
   };
   window.addEventListener('scroll', () => {
     if (!ticking) { requestAnimationFrame(onScroll); ticking = true; }
   }, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
   onScroll();
 
   // Mobile menu
@@ -112,6 +129,38 @@
       anim.oncancel = () => { anim = null; };
     });
   });
+
+  /* ---------------- Community gallery lightbox ---------------- */
+  const lb = $('#lightbox');
+  if (lb && typeof lb.showModal === 'function') {
+    const shots = $$('.g-btn');
+    const lbImg = $('#lbImg');
+    const lbCap = $('#lbCap');
+    let current = 0;
+    const show = i => {
+      current = (i + shots.length) % shots.length;
+      const btn = shots[current];
+      lbImg.src = btn.dataset.full;
+      lbImg.alt = $('img', btn).alt;
+      lbCap.textContent = btn.dataset.caption;
+    };
+    shots.forEach((btn, i) => btn.addEventListener('click', () => {
+      show(i);
+      lb.showModal();
+    }));
+    lb.addEventListener('click', e => {
+      const action = e.target.closest('[data-lb]')?.dataset.lb;
+      if (action === 'close' || e.target === lb) lb.close();       // close button or backdrop
+      else if (action === 'next') show(current + 1);
+      else if (action === 'prev') show(current - 1);
+    });
+    lb.addEventListener('keydown', e => {
+      // RTL: the left arrow moves forward
+      if (e.key === 'ArrowLeft') show(current + 1);
+      if (e.key === 'ArrowRight') show(current - 1);
+    });
+    lb.addEventListener('close', () => { shots[current].focus({ preventScroll: true }); });
+  }
 
   /* ---------------- Lead form ---------------- */
   const form = $('#leadForm');

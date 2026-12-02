@@ -1,0 +1,10 @@
+# Original camera photos (optimized WebP copies live in assets/img/community/)
+assets/img/*.JPG
+assets/img/*.jpg
+
+# Build tooling — not needed on the live site
+node_modules
+src
+tailwind.config.js
+package.json
+package-lock.json
