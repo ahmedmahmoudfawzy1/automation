@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      document.documentElement.className = document.documentElement.className.replace("no-js", "js");
+    </script>
+
+    <!-- ===== SEO ===== -->
+    <title>كورس AI Automation و AI Agents عملي | EraaSoft — n8n · Make · RAG</title>
+    <meta name="description" content="مسار EraaSoft العملي لبناء أنظمة AI Automation و AI Agents بـ n8n و Make و LLMs و RAG من غير خبرة برمجة. 65 ساعة و3 مشاريع حقيقية للـ Portfolio. سجّل اهتمامك الآن." />
+    <meta name="keywords" content="EraaSoft, إيرا سوفت, AI Automation, AI Agents, n8n, Make, RAG, كورس اتمتة, ذكاء اصطناعي, No-Code, Low-Code" />
+    <meta name="author" content="EraaSoft" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#2244a2" />
+    <!-- TODO: استبدل https://example.com بالدومين الحقيقي -->
+    <link rel="canonical" href="https://example.com/" />
+    <link rel="alternate" hreflang="ar" href="https://example.com/" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_EG" />
+    <meta property="og:site_name" content="EraaSoft" />
+    <meta property="og:title" content="من الـ Automation لبناء AI Agents ذكية — مسار عملي 65 ساعة" />
+    <meta property="og:description" content="n8n · Make · LLMs · RAG · AI Agents — و3 مشاريع حقيقية في الـ Portfolio بتاعك. من غير خبرة برمجة." />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image" content="https://example.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="كورس AI Automation و AI Agents عملي — 65 ساعة" />
+    <meta name="twitter:description" content="n8n · Make · LLMs · RAG · AI Agents و3 مشاريع حقيقية." />
+    <meta name="twitter:image" content="https://example.com/og-image.png" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <!-- ===== Performance: fonts (non-blocking) ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Space+Grotesk:wght@700&display=swap"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      " />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Space+Grotesk:wght@700&display=swap" /></noscript>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/main.js" defer></script>
+
+    <!-- ===== Structured data ===== -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Course",
+            "name": "AI Automation & Agentic Systems Engineering",
+            "description": "مسار عملي 65 ساعة لبناء حلول AI Automation و AI Agents باستخدام n8n و Make و LLMs و RAG، مع 3 مشاريع إلزامية.",
+            "inLanguage": "ar",
+            "educationalLevel": "Beginner to Intermediate",
+            "teaches": ["n8n", "Make", "APIs & Webhooks", "Prompt Engineering", "AI Agents", "RAG", "Vector Databases"],
+            "provider": { "@type": "Organization", "name": "EraaSoft", "url": "https://example.com/", "logo": "https://example.com/assets/img/eraasoft-logo.webp" },
+            "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "Blended", "courseWorkload": "PT65H" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "هل محتاج خبرة برمجة؟",
+                "acceptedAnswer": { "@type": "Answer", "text": "لا. المسار No-Code / Low-Code ومحتاج بس مهارات أساسية في استخدام الكمبيوتر والإنترنت والتطبيقات." }
+              },
+              {
+                "@type": "Question",
+                "name": "مدة المسار كام ساعة؟",
+                "acceptedAnswer": { "@type": "Answer", "text": "65 ساعة: 10 جلسات × 6 ساعات، و5 ساعات Project Integration Studio للمراجعة والعروض النهائية." }
+              },
+              {
+                "@type": "Question",
+                "name": "هطلع بإيه في الآخر؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "3 مشاريع عملية: AI Knowledge Assistant بالـ RAG، ونظام AI Lead Qualification، ونظام Audio/Video Content Intelligence، مع Documentation و Handover Pack."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "هل المسار بيشرح Self-hosting و Docker؟",
+                "acceptedAnswer": { "@type": "Answer", "text": "لا. التركيز على تصميم وبناء الحلول. المسار لا يتضمن Docker أو VPS أو Self-hosting أو Server Administration." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body class="overflow-x-hidden">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:start-3 focus:z-[60] focus:rounded-lg focus:bg-brand-primary focus:px-4 focus:py-2 focus:font-bold focus:text-white"
+      >تخطَّ للمحتوى</a
+    >
+
+    <!-- Scroll progress -->
+    <div id="progress" class="fixed inset-x-0 top-0 z-[55] h-[3px] origin-right scale-x-0 bg-gradient-to-l from-brand-primary to-brand-violet" aria-hidden="true"></div>
+
+    <!-- ================= HEADER ================= -->
+    <header id="header" class="sticky top-0 z-50 border-b border-line bg-white/85 backdrop-blur-xl transition-shadow">
+      <div class="wrap flex h-[68px] items-center justify-between gap-4">
+        <a href="#top" class="flex shrink-0 items-center" aria-label="EraaSoft — الرئيسية">
+          <img src="assets/img/eraasoft-logo.webp" alt="EraaSoft" width="142" height="48" class="h-10 w-auto md:h-11" fetchpriority="high" decoding="async" />
+        </a>
+
+        <nav aria-label="القائمة الرئيسية" class="hidden md:block">
+          <ul class="flex gap-7 text-sm text-slate-600">
+            <li><a class="transition hover:text-brand-primary" href="#projects">المشاريع</a></li>
+            <li><a class="transition hover:text-brand-primary" href="#curriculum">المنهج</a></li>
+            <li><a class="transition hover:text-brand-primary" href="#audience">لمين المسار؟</a></li>
+            <li><a class="transition hover:text-brand-primary" href="#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="#register" class="btn-primary !px-4 !py-2.5 text-[13px]">سجّل اهتمامك</a>
+          <button id="menuBtn" class="grid h-10 w-10 place-items-center rounded-lg border border-line md:hidden" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileNav">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobileNav" aria-label="قائمة الموبايل" class="hidden border-t border-line md:hidden">
+        <ul class="wrap grid gap-1 py-3 text-sm">
+          <li><a class="block rounded-lg px-3 py-2 hover:bg-brand-primary/5" href="#projects">المشاريع</a></li>
+          <li><a class="block rounded-lg px-3 py-2 hover:bg-brand-primary/5" href="#curriculum">المنهج</a></li>
+          <li><a class="block rounded-lg px-3 py-2 hover:bg-brand-primary/5" href="#audience">لمين المسار؟</a></li>
+          <li><a class="block rounded-lg px-3 py-2 hover:bg-brand-primary/5" href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ================= 1. HERO ================= -->
+      <section id="top" class="relative overflow-hidden pb-16 pt-14 md:pb-24 md:pt-20" aria-labelledby="hero-title">
+        <div class="pointer-events-none absolute -top-24 start-[-10%] h-80 w-80 rounded-full bg-brand-primary/10 blur-3xl animate-float-slow" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute bottom-0 end-[-8%] h-96 w-96 rounded-full bg-brand-gold/15 blur-3xl animate-float" aria-hidden="true"></div>
+
+        <div class="wrap relative grid items-center gap-12 lg:grid-cols-[1.15fr_.85fr]">
+          <div>
+            <p class="reveal inline-flex items-center gap-2 rounded-full border border-brand-primary/30 bg-brand-primary/[.07] px-3.5 py-1.5 text-xs font-bold text-brand-primary">
+              <span class="relative flex h-2 w-2"
+                ><span class="absolute inline-flex h-full w-full rounded-full bg-brand-gold animate-ping2"></span><span class="relative inline-flex h-2 w-2 rounded-full bg-brand-gold"></span
+              ></span>
+              مسار EraaSoft العملي · No-Code / Low-Code
+            </p>
+
+            <h1 id="hero-title" class="mt-6 text-[clamp(30px,4.3vw,54px)] font-black leading-[1.3] tracking-tight">
+              خلّي الـ <span class="text-gradient">AI</span> يشتغل
+              <span class="relative inline-block whitespace-nowrap">بدالك…<span class="absolute inset-x-0 bottom-[.12em] -z-10 h-[.3em] rounded-full bg-brand-gold/60" aria-hidden="true"></span></span><br />
+              وابنِ أول <span class="text-gradient inline-block whitespace-nowrap" dir="ltr">AI Agent</span> بإيدك
+            </h1>
+
+            <p class="reveal mt-5 max-w-2xl text-base text-slate-600 md:text-lg" style="--d: 160ms">
+              لسه بتضيّع ساعات في نسخ ولصق، وردود متكررة، ومتابعة Leads بتتنسي؟ في <strong class="text-navy">65 ساعة عملي</strong> هتتعلم تبني أنظمة <strong class="text-navy">AI Automation</strong> بـ <span dir="ltr">n8n · Make · RAG</span>
+              بتشتغل لوحدها 24 ساعة — <strong class="text-navy">حتى لو عمرك ما كتبت سطر كود.</strong>
+            </p>
+
+            <div class="reveal mt-8 flex flex-wrap gap-3" style="--d: 240ms">
+              <a href="#register" class="btn-primary text-[15px]"
+                >احجز مكانك دلوقتي
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+              </a>
+              <a href="#curriculum" class="btn-ghost">شوف المنهج التفصيلي</a>
+            </div>
+
+            <dl class="reveal mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4" style="--d: 320ms">
+              <div class="rounded-2xl border border-line bg-ink-700/70 p-4">
+                <dt class="sr-only">ساعات التدريب</dt>
+                <dd class="font-display text-3xl font-bold text-brand-primary" dir="ltr" data-count="65">65</dd>
+                <dd class="text-xs text-muted">ساعة تدريب عملي</dd>
+              </div>
+              <div class="rounded-2xl border border-line bg-ink-700/70 p-4">
+                <dt class="sr-only">الجلسات</dt>
+                <dd class="font-display text-3xl font-bold text-brand-primary" dir="ltr" data-count="10">10</dd>
+                <dd class="text-xs text-muted">Sessions تطبيقية</dd>
+              </div>
+              <div class="rounded-2xl border border-line bg-ink-700/70 p-4">
+                <dt class="sr-only">المستويات</dt>
+                <dd class="font-display text-3xl font-bold text-brand-primary" dir="ltr" data-count="3">3</dd>
+                <dd class="text-xs text-muted">مستويات متدرجة</dd>
+              </div>
+              <div class="rounded-2xl border border-line bg-ink-700/70 p-4">
+                <dt class="sr-only">المشاريع</dt>
+                <dd class="font-display text-3xl font-bold text-brand-primary" dir="ltr" data-count="3">3</dd>
+                <dd class="text-xs text-muted">مشاريع للـ Portfolio</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Animated workflow preview -->
+          <div class="reveal relative mx-auto w-full max-w-md" style="--d: 200ms" aria-hidden="true">
+            <div class="animate-float rounded-3xl border border-line bg-ink-800/90 p-5 shadow-[0_40px_90px_-30px_rgba(34,68,162,.35)]">
+              <div class="mb-4 flex items-center justify-between" dir="ltr">
+                <div class="flex gap-1.5">
+                  <span class="h-2.5 w-2.5 rounded-full bg-rose-500/80"></span><span class="h-2.5 w-2.5 rounded-full bg-amber-300/80"></span
+                  ><span class="h-2.5 w-2.5 rounded-full bg-emerald-300/80"></span>
+                </div>
+                <span class="font-display text-[11px] text-muted">lead-qualification.workflow</span>
+              </div>
+              <ol class="relative grid gap-3" dir="ltr">
+                <span class="absolute bottom-6 left-[27px] top-6 w-px bg-line"></span>
+                <span class="absolute left-[24px] h-2 w-2 rounded-full bg-brand-primary shadow-[0_0_14px_#2244a2] animate-flow"></span>
+                <li class="relative flex items-center gap-3 rounded-xl border border-line bg-ink-900 p-3">
+                  <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-gold/20 text-amber-600">⚡</span>
+                  <div>
+                    <p class="text-[13px] font-bold">Form Trigger</p>
+                    <p class="text-[11px] text-muted">New lead received</p>
+                  </div>
+                </li>
+                <li class="relative flex items-center gap-3 rounded-xl border border-line bg-ink-900 p-3">
+                  <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-violet/15 text-brand-violet">✦</span>
+                  <div>
+                    <p class="text-[13px] font-bold">AI Analysis</p>
+                    <p class="text-[11px] text-muted">Extract need · service fit</p>
+                  </div>
+                </li>
+                <li class="relative flex items-center gap-3 rounded-xl border border-line bg-ink-900 p-3">
+                  <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-sky/15 text-brand-sky">◎</span>
+                  <div class="flex-1">
+                    <p class="text-[13px] font-bold">Lead Score</p>
+                    <div class="mt-1.5 h-1.5 overflow-hidden rounded-full bg-line"><div class="h-full w-[82%] rounded-full bg-gradient-to-r from-brand-primary to-brand-green"></div></div>
+                  </div>
+                  <span class="rounded-md bg-rose-500/15 px-2 py-0.5 text-[10px] font-bold text-rose-600">HOT · 82</span>
+                </li>
+                <li class="relative flex items-center gap-3 rounded-xl border border-line bg-ink-900 p-3">
+                  <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-brand-green/15 text-brand-green">✓</span>
+                  <div>
+                    <p class="text-[13px] font-bold">CRM + Sales Alert</p>
+                    <p class="text-[11px] text-muted">Human approval → follow-up</p>
+                  </div>
+                </li>
+              </ol>
+              <p class="mt-4 flex items-center gap-2 text-[11px] text-brand-green" dir="ltr"><span class="h-1.5 w-1.5 rounded-full bg-brand-green"></span>Workflow executed successfully · 1.4s</p>
+            </div>
+            <div class="absolute -bottom-5 -start-4 hidden rounded-2xl border border-line bg-ink-700 px-4 py-3 text-xs shadow-xl sm:block animate-float-slow">
+              <p class="font-bold text-navy">مشروع حقيقي هتبنيه بإيدك</p>
+              <p class="text-muted">Project 02 · Session 06</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Tools marquee ================= -->
+      <section aria-label="الأدوات المستخدمة" class="border-y border-line bg-ink-900/60 py-5">
+        <div class="overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)]" dir="ltr">
+          <ul class="flex w-max animate-marquee gap-10 font-display text-sm font-bold text-slate-500 hover:[animation-play-state:paused]">
+            <li>n8n</li>
+            <li>Make</li>
+            <li>OpenAI</li>
+            <li>Google Gemini</li>
+            <li>Anthropic Claude</li>
+            <li>Pinecone</li>
+            <li>Supabase Vector</li>
+            <li>Whisper</li>
+            <li>Postman</li>
+            <li>Google Sheets</li>
+            <li>Gmail</li>
+            <li>Webhooks</li>
+            <li>REST APIs</li>
+            <li aria-hidden="true">n8n</li>
+            <li aria-hidden="true">Make</li>
+            <li aria-hidden="true">OpenAI</li>
+            <li aria-hidden="true">Google Gemini</li>
+            <li aria-hidden="true">Anthropic Claude</li>
+            <li aria-hidden="true">Pinecone</li>
+            <li aria-hidden="true">Supabase Vector</li>
+            <li aria-hidden="true">Whisper</li>
+            <li aria-hidden="true">Postman</li>
+            <li aria-hidden="true">Google Sheets</li>
+            <li aria-hidden="true">Gmail</li>
+            <li aria-hidden="true">Webhooks</li>
+            <li aria-hidden="true">REST APIs</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= 2. PROBLEM ================= -->
+      <section class="py-20 md:py-24" aria-labelledby="pain-title">
+        <div class="wrap">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <p class="kicker">THE PROBLEM</p>
+            <h2 id="pain-title" class="h2">وقتك بيضيع في شغل المفروض يتعمل لوحده</h2>
+            <p class="lead-muted mt-3">الشركات النهارده مش محتاجة حد يعرف أسماء أدوات AI… محتاجة حد يعرف يحوّلها لنظام شغّال بيوفّر وقت وفلوس.</p>
+          </div>
+          <div class="mt-12 grid gap-4 md:grid-cols-3">
+            <article class="reveal card card-hover" style="--d: 0ms">
+              <span class="grid h-11 w-11 place-items-center rounded-xl bg-rose-500/10 text-xl" aria-hidden="true">📋</span>
+              <h3 class="mt-4 text-lg font-bold">نسخ ولصق بلا نهاية</h3>
+              <p class="mt-2 text-sm text-muted">بيانات بتتنقل يدوي بين Forms وSheets والإيميل — وأخطاء بتتكرر كل يوم.</p>
+            </article>
+            <article class="reveal card card-hover" style="--d: 100ms">
+              <span class="grid h-11 w-11 place-items-center rounded-xl bg-amber-500/10 text-xl" aria-hidden="true">💬</span>
+              <h3 class="mt-4 text-lg font-bold">نفس الأسئلة كل مرة</h3>
+              <p class="mt-2 text-sm text-muted">فريق الدعم بيرد على نفس الاستفسارات بدل ما يركز على الحالات اللي محتاجة إنسان فعلًا.</p>
+            </article>
+            <article class="reveal card card-hover" style="--d: 200ms">
+              <span class="grid h-11 w-11 place-items-center rounded-xl bg-sky-500/10 text-xl" aria-hidden="true">📉</span>
+              <h3 class="mt-4 text-lg font-bold">Leads بتضيع</h3>
+              <p class="mt-2 text-sm text-muted">عملاء محتملين بيستنوا رد متأخر، ومحدش عارف مين فيهم جاهز يشتري.</p>
+            </article>
+          </div>
+          <p class="reveal mx-auto mt-10 max-w-2xl rounded-2xl border border-brand-primary/30 bg-brand-primary/[.06] p-5 text-center text-[15px] text-slate-700">
+            <strong class="text-brand-primary">الحل؟</strong> إنك تبقى الشخص اللي يعرف يبني الأنظمة دي — Workflows ذكية وAI Agents محددة الصلاحيات، مختبرة وجاهزة للتسليم.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= 3. PROJECTS (outcome first) ================= -->
+      <section id="projects" class="cv-auto py-20 md:py-24" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="reveal flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <p class="kicker">GRADUATE PORTFOLIO</p>
+              <h2 id="projects-title" class="h2">3 مشاريع حقيقية هتبنيها بإيدك</h2>
+            </div>
+            <p class="lead-muted max-w-md">مش تمارين منفصلة. كل مشروع بيختبر مهارات مختلفة من تصميم الـ Workflow لحد جودة الـ AI والتسليم — وتعرضه في الـ Portfolio بتاعك.</p>
+          </div>
+          <div class="mt-10 grid gap-5 md:grid-cols-3">
+            <article class="reveal card card-hover relative overflow-hidden">
+              <span class="absolute -end-8 -top-8 h-28 w-28 rounded-full bg-brand-primary/10" aria-hidden="true"></span>
+              <p class="font-display text-[11px] font-bold text-brand-primary" dir="ltr">PROJECT 01 · SESSION 08</p>
+              <h3 class="mt-2 text-xl font-bold">AI Knowledge Assistant <span class="text-muted">(RAG)</span></h3>
+              <p class="mt-2 text-sm text-muted">مساعد ذكي بيقرأ مستندات الشركة، يسترجع المعلومة الصح قبل ما يجاوب، ويذكر المصدر — ويرفض يجاوب لو المعلومة مش موجودة.</p>
+              <div class="mt-4 flex flex-wrap gap-1.5" dir="ltr">
+                <span class="pill">Embeddings</span><span class="pill">Vector Search</span><span class="pill">Citations</span><span class="pill">Evaluation</span>
+              </div>
+            </article>
+            <article class="reveal card card-hover relative overflow-hidden" style="--d: 100ms">
+              <span class="absolute -end-8 -top-8 h-28 w-28 rounded-full bg-brand-violet/10" aria-hidden="true"></span>
+              <p class="font-display text-[11px] font-bold text-brand-primary" dir="ltr">PROJECT 02 · SESSION 06</p>
+              <h3 class="mt-2 text-xl font-bold">AI Lead Generation & Qualification</h3>
+              <p class="mt-2 text-sm text-muted">نظام بيستقبل العملاء المحتملين، ينظف البيانات، يحلل الاحتياج، ويدّي كل Lead سكور من 0 لـ 100 بناءً على أدلة واضحة.</p>
+              <div class="mt-4 flex flex-wrap gap-1.5" dir="ltr">
+                <span class="pill">Lead Scoring</span><span class="pill">CRM / Sheets</span><span class="pill">Sales Alerts</span><span class="pill">Human Approval</span>
+              </div>
+            </article>
+            <article class="reveal card card-hover relative overflow-hidden" style="--d: 200ms">
+              <span class="absolute -end-8 -top-8 h-28 w-28 rounded-full bg-brand-green/10" aria-hidden="true"></span>
+              <p class="font-display text-[11px] font-bold text-brand-primary" dir="ltr">PROJECT 03 · SESSION 09</p>
+              <h3 class="mt-2 text-xl font-bold">Audio / Video Content Intelligence</h3>
+              <p class="mt-2 text-sm text-muted">حوّل تسجيلات الاجتماعات والفيديوهات لملخصات وقرارات وAction Items وتوصيات محتوى مبنية على Metrics حقيقية.</p>
+              <div class="mt-4 flex flex-wrap gap-1.5" dir="ltr"><span class="pill">Transcription</span><span class="pill">Meeting Intel</span><span class="pill">Content Analysis</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. CURRICULUM ================= -->
+      <section id="curriculum" class="cv-auto py-20 md:py-24" aria-labelledby="curriculum-title">
+        <div class="wrap">
+          <div class="reveal flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <p class="kicker">CURRICULUM · 3 LEVELS</p>
+              <h2 id="curriculum-title" class="h2">رحلة التعلم خطوة بخطوة</h2>
+            </div>
+            <p class="lead-muted max-w-md">ابدأ بالأساسيات، اربط الـ AI بالـ Workflows، وبعدها ابنِ أنظمة ذكية واختبرها باحتراف. اضغط على أي Session للتفاصيل.</p>
+          </div>
+
+          <!-- Level 1 -->
+          <div class="mt-10 grid gap-6">
+            <article class="reveal overflow-hidden rounded-3xl border border-line bg-ink-800/80">
+              <header class="flex items-center justify-between gap-4 bg-gradient-to-l from-ink-600 to-ink-700 p-5 md:p-6">
+                <div class="flex items-center gap-4">
+                  <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-brand-primary/10 font-display text-lg font-bold text-brand-primary">01</span>
+                  <div>
+                    <h3 class="text-lg font-bold md:text-xl">Automation & Integration Foundations</h3>
+                    <p class="text-xs text-muted md:text-sm">افهم العملية، صمّم الـ Workflow، واربط التطبيقات والبيانات.</p>
+                  </div>
+                </div>
+                <span class="whitespace-nowrap font-display text-xs font-bold text-brand-primary" dir="ltr">18 HOURS</span>
+              </header>
+              <div class="grid gap-2.5 p-3 md:p-4">
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors" open>
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S01</span
+                      ><span dir="ltr">AI Automation Foundations & Business Process Design</span></span
+                    ><span class="flex items-center gap-2"><span class="pill hidden sm:inline-flex">6h</span><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span>
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Traditional Automation vs AI Automation vs AI Agents</li>
+                      <li>Chatbot vs AI Agent</li>
+                      <li>Task vs Workflow vs End-to-End Process</li>
+                      <li>Business Process Mapping: AS-IS vs TO-BE</li>
+                      <li>Identifying Automation Opportunities</li>
+                      <li>When to Use Rules, AI, or Agents</li>
+                      <li>Business Value, ROI & Efficiency</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> ارسم Customer Support Process وحدد الخطوات المناسبة للـ Rules والـ AI والـ Agent والـ Human Approval.</p>
+                    <p class="deliver">Deliverable: Business Process Map + Automation Decision Matrix</p>
+                  </div>
+                </details>
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S02</span><span dir="ltr">Workflow Engineering with n8n</span></span
+                    ><span class="flex items-center gap-2"><span class="pill hidden sm:inline-flex">6h</span><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span>
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Workflows, Nodes, Connections & Executions</li>
+                      <li>Manual, Schedule, Webhook & App Triggers</li>
+                      <li>IF, Switch, Filter & Merge</li>
+                      <li>Data Items, Field Mapping & Expressions</li>
+                      <li>Loops, Batching & Routing</li>
+                      <li>Testing & Debugging</li>
+                      <li>Reusable Sub-workflows</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> Workflow يبدأ من Google Forms، يسجّل في Sheets، يبعت Email، ويوجّه الحالات بـ IF/Switch.</p>
+                    <p class="deliver">Deliverable: Working Multi-Step n8n Workflow</p>
+                  </div>
+                </details>
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S03</span
+                      ><span dir="ltr">Make, APIs, Webhooks & Integration Design</span></span
+                    ><span class="flex items-center gap-2"><span class="pill hidden sm:inline-flex">6h</span><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span>
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Make: Scenarios, Routers, Iterators & Aggregators</li>
+                      <li>n8n vs Make vs Zapier: Trade-offs</li>
+                      <li>REST APIs, HTTP Methods & JSON</li>
+                      <li>Webhooks vs Polling</li>
+                      <li>API Keys, OAuth & Credential Safety</li>
+                      <li>Status Codes, Rate Limits, Pagination & Retries</li>
+                      <li>HTTP Request Node & Postman</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> سيناريو تكامل في Make، نفس المنطق في n8n، ثم اتصال بـ API والتعامل مع حالات الفشل.</p>
+                    <p class="deliver">Deliverable: Make Scenario + API Integration & Error Handling Matrix</p>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <!-- Level 2 -->
+            <article class="reveal overflow-hidden rounded-3xl border border-line bg-ink-800/80">
+              <header class="flex items-center justify-between gap-4 bg-gradient-to-l from-ink-600 to-ink-700 p-5 md:p-6">
+                <div class="flex items-center gap-4">
+                  <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-brand-violet/10 font-display text-lg font-bold text-brand-violet">02</span>
+                  <div>
+                    <h3 class="text-lg font-bold md:text-xl">LLMs & AI-Powered Workflows</h3>
+                    <p class="text-xs text-muted md:text-sm">حوّل الـ Workflow من قواعد ثابتة لمعالجة ذكية للمعلومات.</p>
+                  </div>
+                </div>
+                <span class="whitespace-nowrap font-display text-xs font-bold text-brand-violet" dir="ltr">18 HOURS</span>
+              </header>
+              <div class="grid gap-2.5 p-3 md:p-4">
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S04</span
+                      ><span dir="ltr">LLM Fundamentals & Prompt Engineering</span></span
+                    ><span class="flex items-center gap-2"><span class="pill hidden sm:inline-flex">6h</span><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span>
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Tokens, Tokenization & Context Window</li>
+                      <li>Model vs Agent · Temperature</li>
+                      <li>Zero-shot & Few-shot Prompting</li>
+                      <li>Extraction, Classification & Summarization</li>
+                      <li>Structured Outputs & JSON</li>
+                      <li>Grounding, Hallucination & Bias</li>
+                      <li>Privacy & Human Verification</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> Prompt Library لاستخراج بيانات Leads واختبارها على مدخلات ناقصة وغامضة.</p>
+                    <p class="deliver">Deliverable: Prompt Library + AI Output Quality Scorecard</p>
+                  </div>
+                </details>
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S05</span
+                      ><span dir="ltr">AI Integration in n8n & Intelligent Workflows</span></span
+                    ><span class="flex items-center gap-2"><span class="pill hidden sm:inline-flex">6h</span><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span>
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Connecting LLM Providers to n8n</li>
+                      <li>AI Classification, Extraction & Summarization</li>
+                      <li>Combining Rules with AI Decisions</li>
+                      <li>Data Validation & Output Verification</li>
+                      <li>Human-in-the-Loop Approval</li>
+                      <li>Fallbacks & AI Workflow Testing</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> Email Classification وDocument Summarizer مع موافقة بشرية قبل تنفيذ الإجراء.</p>
+                    <p class="deliver">Deliverable: AI-Powered Business Workflow</p>
+                  </div>
+                </details>
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S06</span
+                      ><span dir="ltr">AI Lead Generation & Qualification System</span></span
+                    ><span class="flex items-center gap-2"
+                      ><span class="pill hidden border-brand-violet/50 text-brand-violet sm:inline-flex">Project 02</span
+                      ><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span
+                    >
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Lead Capture via Forms & Webhooks</li>
+                      <li>Validation, Normalization & Deduplication</li>
+                      <li>Evidence-Based Lead Scoring (0–100)</li>
+                      <li>Hot / Warm / Cold Classification</li>
+                      <li>CRM or Google Sheets Integration</li>
+                      <li>Consent-Aware Follow-up Drafts</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> Form → Validation → AI Analysis → Score → Sheets → Sales Notification → Follow-up Draft.</p>
+                    <p class="deliver">Deliverable: End-to-End AI Lead Qualification System</p>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <!-- Level 3 -->
+            <article class="reveal overflow-hidden rounded-3xl border border-line bg-ink-800/80">
+              <header class="flex items-center justify-between gap-4 bg-gradient-to-l from-ink-600 to-ink-700 p-5 md:p-6">
+                <div class="flex items-center gap-4">
+                  <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-brand-green/10 font-display text-lg font-bold text-brand-green">03</span>
+                  <div>
+                    <h3 class="text-lg font-bold md:text-xl">AI Agents, RAG & Intelligent Systems</h3>
+                    <p class="text-xs text-muted md:text-sm">ابنِ أنظمة بتستعين بالأدوات والمعرفة، وقيّم موثوقيتها وسلّمها.</p>
+                  </div>
+                </div>
+                <span class="whitespace-nowrap font-display text-xs font-bold text-brand-green" dir="ltr">24 HOURS</span>
+              </header>
+              <div class="grid gap-2.5 p-3 md:p-4">
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S07</span
+                      ><span dir="ltr">AI Agents: Tools, Memory & Decision Making</span></span
+                    ><span class="flex items-center gap-2"><span class="pill hidden sm:inline-flex">6h</span><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span>
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Agent Architecture: Goal, Model & Tools</li>
+                      <li>Observation → Decision → Action</li>
+                      <li>Workflow vs Agent</li>
+                      <li>Tool Calling, Permissions & Stop Conditions</li>
+                      <li>Short-Term vs Persistent Memory</li>
+                      <li>Single-Agent vs Multi-Agent · MCP Intro</li>
+                      <li>Guardrails & Auditability</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> نفس الـ Use Case مرة كـ Fixed Workflow ومرة كـ Bounded Agent ومقارنة النتائج.</p>
+                    <p class="deliver">Deliverable: Workflow-vs-Agent Comparison + Bounded AI Agent</p>
+                  </div>
+                </details>
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S08</span><span dir="ltr">RAG, Embeddings & Vector Databases</span></span
+                    ><span class="flex items-center gap-2"
+                      ><span class="pill hidden border-brand-violet/50 text-brand-violet sm:inline-flex">Project 01</span
+                      ><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span
+                    >
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>What is RAG · RAG vs Fine-tuning</li>
+                      <li>Ingestion, Chunking & Overlap</li>
+                      <li>Embeddings & Similarity Search</li>
+                      <li>Metadata Filters & Top-K</li>
+                      <li>Grounded Answers & Citations</li>
+                      <li>Safe Fallback & Evaluation</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> اربط مستندات PDF أو Drive بـ Vector Store وابنِ Knowledge Assistant بيجاوب بالمصادر.</p>
+                    <p class="deliver">Deliverable: AI Knowledge Assistant + RAG Evaluation Report</p>
+                  </div>
+                </details>
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S09</span><span dir="ltr">Audio, Video & Content Intelligence</span></span
+                    ><span class="flex items-center gap-2"
+                      ><span class="pill hidden border-brand-violet/50 text-brand-violet sm:inline-flex">Project 03</span
+                      ><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span
+                    >
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Speech-to-Text & Transcription</li>
+                      <li>Transcript Quality & Limitations</li>
+                      <li>Meeting Summaries & Action Items</li>
+                      <li>Hooks, Topics & Style Patterns</li>
+                      <li>Transcripts + Performance Metrics</li>
+                      <li>Evidence-Based Recommendations</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> Meeting Recording → Transcript → Summary → Action Items، وتحليل فيديوهات مع الـ Metrics.</p>
+                    <p class="deliver">Deliverable: Content Intelligence System</p>
+                  </div>
+                </details>
+                <details class="session rounded-2xl border border-line bg-ink-900 transition-colors">
+                  <summary>
+                    <span class="flex items-center gap-3"
+                      ><span class="rounded-md bg-brand-primary/10 px-2 py-1 font-display text-[11px] text-brand-primary" dir="ltr">S10</span
+                      ><span dir="ltr">Reliability, Evaluation & Solution Handover</span></span
+                    ><span class="flex items-center gap-2"><span class="pill hidden sm:inline-flex">6h</span><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></span>
+                  </summary>
+                  <div class="session-body">
+                    <h4 class="mb-1.5 mt-2 text-xs font-bold text-brand-primary">المحاور الأساسية</h4>
+                    <ul dir="ltr" class="text-start">
+                      <li>Acceptance Criteria & Ground-Truth Tests</li>
+                      <li>Correctness & Faithfulness</li>
+                      <li>Bounded Retries & Duplicate Prevention</li>
+                      <li>Least Privilege & Data Minimization</li>
+                      <li>Prompt Injection Awareness</li>
+                      <li>Documentation, Demo & Handover</li>
+                    </ul>
+                    <p class="mt-3"><strong class="text-navy">Lab:</strong> اختبر المشاريع الثلاثة، حاكي حالات فشل، وجهّز Documentation واعرض الحل.</p>
+                    <p class="deliver">Deliverable: Acceptance-Test Reports + Handover Pack</p>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </div>
+
+          <p class="reveal mt-6 rounded-2xl border border-brand-primary/30 bg-brand-primary/[.05] p-5 text-sm text-slate-600">
+            <strong class="text-navy">+ Project Integration Studio · 5 ساعات:</strong> مراجعة واختبار المشاريع الثلاثة، الحالات الطرفية، والعروض النهائية.
+            <strong class="text-brand-primary">الإجمالي: 65 ساعة.</strong>
+          </p>
+        </div>
+      </section>
+
+      <!-- Mid CTA -->
+      <section class="py-6" aria-label="دعوة للتسجيل">
+        <div class="wrap">
+          <div class="reveal relative overflow-hidden rounded-3xl bg-gradient-to-l from-brand-primary to-brand-dark p-8 text-center text-white md:p-12">
+            <span class="pointer-events-none absolute -end-16 -top-16 h-56 w-56 rounded-full bg-brand-gold/25 blur-2xl animate-float" aria-hidden="true"></span>
+            <span class="pointer-events-none absolute -bottom-20 -start-10 h-56 w-56 rounded-full bg-white/10 blur-2xl animate-float-slow" aria-hidden="true"></span>
+            <h2 class="relative text-2xl font-black md:text-3xl">جاهز تبني أول AI Agent ليك مع EraaSoft؟</h2>
+            <p class="relative mx-auto mt-3 max-w-xl text-sm text-blue-100 md:text-base">سيب بياناتك وهنتواصل معاك بكل التفاصيل: المواعيد، طريقة الحضور، والأسعار.</p>
+            <a href="#register" class="btn-gold relative mt-6 text-[15px]">سجّل اهتمامك مجانًا</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. HOW YOU LEARN ================= -->
+      <section class="cv-auto py-20 md:py-24" aria-labelledby="method-title">
+        <div class="wrap">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <p class="kicker">HOW YOU LEARN</p>
+            <h2 id="method-title" class="h2">75% من وقتك تطبيق عملي</h2>
+            <p class="lead-muted mt-3">كل جلسة 6 ساعات متوازنة بين الفهم والبناء والتحدي وربط الحل باحتياج الـ Business.</p>
+          </div>
+          <ol class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="reveal card card-hover">
+              <p class="font-display text-3xl font-bold text-brand-primary" dir="ltr">1h</p>
+              <h3 class="mt-2 font-bold">Concept & Real Examples</h3>
+              <p class="mt-1 text-sm text-muted">المفهوم مربوط بمشكلة حقيقية من السوق.</p>
+            </li>
+            <li class="reveal card card-hover" style="--d: 100ms">
+              <p class="font-display text-3xl font-bold text-brand-primary" dir="ltr">3h</p>
+              <h3 class="mt-2 font-bold">Guided Live Building</h3>
+              <p class="mt-1 text-sm text-muted">نبني الحل خطوة بخطوة مع شرح كل Node وكل قرار.</p>
+            </li>
+            <li class="reveal card card-hover" style="--d: 200ms">
+              <p class="font-display text-3xl font-bold text-brand-primary" dir="ltr">1.5h</p>
+              <h3 class="mt-2 font-bold">Student Lab & Challenge</h3>
+              <p class="mt-1 text-sm text-muted">تطبيق مستقل واختبار سيناريوهات مختلفة.</p>
+            </li>
+            <li class="reveal card card-hover" style="--d: 300ms">
+              <p class="font-display text-3xl font-bold text-brand-primary" dir="ltr">0.5h</p>
+              <h3 class="mt-2 font-bold">Review & Discussion</h3>
+              <p class="mt-1 text-sm text-muted">القيمة والمخاطر وحدود الحل.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================= 6. AUDIENCE ================= -->
+      <section id="audience" class="cv-auto py-20 md:py-24" aria-labelledby="audience-title">
+        <div class="wrap">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <p class="kicker">IS IT FOR YOU?</p>
+            <h2 id="audience-title" class="h2">المسار ده مناسب ليك لو…</h2>
+          </div>
+          <div class="mt-12 grid gap-5 md:grid-cols-2">
+            <div class="reveal card border-brand-green/30">
+              <h3 class="flex items-center gap-2 text-lg font-bold text-brand-green"><span aria-hidden="true">✓</span> مناسب لـ</h3>
+              <ul class="mt-4 grid gap-3 text-sm text-slate-600">
+                <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">●</span>مهتم بـ AI Automation وعايز تشتغل فيه فعليًا</li>
+                <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">●</span>رائد أعمال عايز يوفّر وقت فريقه</li>
+                <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">●</span>Business Analyst أو شغال في Operations</li>
+                <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">●</span>مطوّر عايز يبني Low-Code Solutions بسرعة</li>
+                <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">●</span>معاك مهارات كمبيوتر وإنترنت أساسية — <strong class="text-navy">مش محتاج خبرة برمجة</strong></li>
+              </ul>
+            </div>
+            <div class="reveal card" style="--d: 120ms">
+              <h3 class="flex items-center gap-2 text-lg font-bold text-rose-600"><span aria-hidden="true">✕</span> مش هتلاقي هنا</h3>
+              <ul class="mt-4 grid gap-3 text-sm text-slate-600">
+                <li class="flex gap-3"><span class="text-rose-600" aria-hidden="true">●</span>كورس Python مكثف</li>
+                <li class="flex gap-3"><span class="text-rose-600" aria-hidden="true">●</span>تدريب على بناء LLM من الصفر</li>
+                <li class="flex gap-3"><span class="text-rose-600" aria-hidden="true">●</span>Docker أو VPS أو Self-hosting</li>
+                <li class="flex gap-3"><span class="text-rose-600" aria-hidden="true">●</span>Server Administration</li>
+              </ul>
+              <p class="mt-5 text-xs text-muted">إحنا بنركز على حاجة واحدة: إنك تصمّم وتبني وتسلّم حلول شغالة.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. OUTCOMES ================= -->
+      <section class="cv-auto py-20 md:py-24" aria-labelledby="outcomes-title">
+        <div class="wrap">
+          <div class="reveal flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <p class="kicker">LEARNING OUTCOMES</p>
+              <h2 id="outcomes-title" class="h2">بعد المسار هتقدر…</h2>
+            </div>
+            <p class="lead-muted max-w-md">تحلل المشكلة، تختار التصميم المناسب، تبني الحل، تختبره وتوثّقه.</p>
+          </div>
+          <ul class="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تحلل Business Processes وتحدد فرص الأتمتة
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm" style="--d: 50ms">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تبني Workflows احترافية بـ n8n وMake
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm" style="--d: 100ms">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تتعامل مع APIs وJSON وWebhooks بثقة
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تصمم Prompts وStructured Outputs موثوقة
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm" style="--d: 50ms">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تبني AI Agents محددة الصلاحيات بـ Tools وMemory
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm" style="--d: 100ms">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تبني RAG بـ Embeddings وVector DB
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تصمم Error Handling وHuman Escalation
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm" style="--d: 50ms">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>تقيّم جودة الـ AI وتمنع الـ Hallucination
+            </li>
+            <li class="reveal flex gap-3 rounded-xl border border-line bg-ink-700/60 p-4 text-sm" style="--d: 100ms">
+              <span class="font-black text-brand-green" aria-hidden="true">✓</span>توثّق وتسلّم الحل زي المحترفين
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= 8. ASSESSMENT ================= -->
+      <section class="cv-auto py-20 md:py-24" aria-labelledby="assess-title">
+        <div class="wrap grid items-center gap-10 lg:grid-cols-2">
+          <div class="reveal">
+            <p class="kicker">ASSESSMENT</p>
+            <h2 id="assess-title" class="h2">تقييم مبني على اللي بتبنيه</h2>
+            <p class="lead-muted mt-3">مش على الحضور أو حفظ المصطلحات. 60% من التقييم على جودة المشاريع الثلاثة.</p>
+          </div>
+          <ul class="reveal grid gap-3" id="bars">
+            <li>
+              <div class="mb-1 flex justify-between text-sm"><span>Project 01 · RAG</span><b class="font-display text-brand-primary" dir="ltr">25%</b></div>
+              <div class="h-2 overflow-hidden rounded-full bg-line">
+                <div class="bar h-full w-0 rounded-full bg-gradient-to-l from-brand-primary to-brand-sky transition-[width] duration-1000 ease-out" data-w="25"></div>
+              </div>
+            </li>
+            <li>
+              <div class="mb-1 flex justify-between text-sm"><span>Project 02 · Lead Generation</span><b class="font-display text-brand-primary" dir="ltr">20%</b></div>
+              <div class="h-2 overflow-hidden rounded-full bg-line">
+                <div class="bar h-full w-0 rounded-full bg-gradient-to-l from-brand-primary to-brand-sky transition-[width] duration-1000 ease-out" data-w="20"></div>
+              </div>
+            </li>
+            <li>
+              <div class="mb-1 flex justify-between text-sm"><span>Guided Labs</span><b class="font-display text-brand-primary" dir="ltr">20%</b></div>
+              <div class="h-2 overflow-hidden rounded-full bg-line">
+                <div class="bar h-full w-0 rounded-full bg-gradient-to-l from-brand-primary to-brand-sky transition-[width] duration-1000 ease-out" data-w="20"></div>
+              </div>
+            </li>
+            <li>
+              <div class="mb-1 flex justify-between text-sm"><span>Project 03 · Content Intelligence</span><b class="font-display text-brand-primary" dir="ltr">15%</b></div>
+              <div class="h-2 overflow-hidden rounded-full bg-line">
+                <div class="bar h-full w-0 rounded-full bg-gradient-to-l from-brand-primary to-brand-sky transition-[width] duration-1000 ease-out" data-w="15"></div>
+              </div>
+            </li>
+            <li>
+              <div class="mb-1 flex justify-between text-sm"><span>Concept Checks</span><b class="font-display text-brand-primary" dir="ltr">10%</b></div>
+              <div class="h-2 overflow-hidden rounded-full bg-line">
+                <div class="bar h-full w-0 rounded-full bg-gradient-to-l from-brand-primary to-brand-sky transition-[width] duration-1000 ease-out" data-w="10"></div>
+              </div>
+            </li>
+            <li>
+              <div class="mb-1 flex justify-between text-sm"><span>Final Demo & Documentation</span><b class="font-display text-brand-primary" dir="ltr">10%</b></div>
+              <div class="h-2 overflow-hidden rounded-full bg-line">
+                <div class="bar h-full w-0 rounded-full bg-gradient-to-l from-brand-primary to-brand-sky transition-[width] duration-1000 ease-out" data-w="10"></div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= 9. FAQ ================= -->
+      <section id="faq" class="cv-auto py-20 md:py-24" aria-labelledby="faq-title">
+        <div class="wrap max-w-3xl">
+          <div class="reveal text-center">
+            <p class="kicker">FAQ</p>
+            <h2 id="faq-title" class="h2">أسئلة بتتكرر</h2>
+          </div>
+          <div class="mt-10 grid gap-3">
+            <details class="session reveal rounded-2xl border border-line bg-ink-800">
+              <summary>هل محتاج خبرة برمجة؟<span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <div class="session-body text-sm">لا. المسار No-Code / Low-Code ومحتاج بس مهارات أساسية في استخدام الكمبيوتر والإنترنت والتطبيقات.</div>
+            </details>
+            <details class="session reveal rounded-2xl border border-line bg-ink-800">
+              <summary>مدة المسار كام ساعة؟<span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <div class="session-body text-sm">65 ساعة: 10 جلسات × 6 ساعات، و5 ساعات Project Integration Studio للمراجعة والعروض النهائية.</div>
+            </details>
+            <details class="session reveal rounded-2xl border border-line bg-ink-800">
+              <summary>هطلع بإيه في الآخر؟<span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <div class="session-body text-sm">
+                3 مشاريع عملية: AI Knowledge Assistant بالـ RAG، ونظام AI Lead Qualification، ونظام Audio/Video Content Intelligence — مع Documentation و Handover Pack تعرضهم في الـ Portfolio.
+              </div>
+            </details>
+            <details class="session reveal rounded-2xl border border-line bg-ink-800">
+              <summary>هل المسار بيشرح Self-hosting و Docker؟<span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <div class="session-body text-sm">لا. التركيز على تصميم وبناء الحلول. المسار لا يتضمن Docker أو VPS أو Self-hosting أو Server Administration.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 10. REGISTER FORM ================= -->
+      <section id="register" class="relative overflow-hidden py-20 md:py-28" aria-labelledby="register-title">
+        <div class="pointer-events-none absolute inset-x-0 top-0 mx-auto h-72 max-w-3xl rounded-full bg-brand-primary/10 blur-3xl" aria-hidden="true"></div>
+        <div class="wrap relative grid gap-10 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
+          <div class="reveal">
+            <p class="kicker">REGISTER NOW</p>
+            <h2 id="register-title" class="h2">خطوتك الأولى في عالم <span class="text-gradient">AI Automation</span></h2>
+            <p class="mt-4 text-slate-600">سيب بياناتك في أقل من دقيقة، وفريقنا هيتواصل معاك بتفاصيل المواعيد والأسعار وطريقة الحضور.</p>
+            <ul class="mt-6 grid gap-3 text-sm text-slate-600">
+              <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">✓</span>65 ساعة تدريب عملي على أدوات السوق</li>
+              <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">✓</span>3 مشاريع حقيقية في الـ Portfolio</li>
+              <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">✓</span>من غير خبرة برمجة سابقة</li>
+              <li class="flex gap-3"><span class="text-brand-green" aria-hidden="true">✓</span>التسجيل مش ملزم — بنرد على كل استفساراتك الأول</li>
+            </ul>
+          </div>
+
+          <div class="reveal relative rounded-3xl border border-line bg-ink-800/95 p-6 shadow-[0_40px_90px_-40px_rgba(34,68,162,.45)] md:p-8" style="--d: 120ms">
+            <!-- TODO: حط هنا رابط الـ Webhook (n8n / Make / Formspree) في data-endpoint -->
+            <form id="leadForm" novalidate data-endpoint="" class="grid gap-4" aria-describedby="formNote">
+              <div>
+                <label for="name" class="field-label">الاسم بالكامل <span class="text-rose-600" aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" class="field" autocomplete="name" placeholder="مثال: أحمد محمد" maxlength="60" required aria-describedby="name-error" />
+                <p id="name-error" class="field-error" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="email" class="field-label">البريد الإلكتروني <span class="text-rose-600" aria-hidden="true">*</span></label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  class="field text-left"
+                  dir="ltr"
+                  inputmode="email"
+                  autocomplete="email"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  placeholder="name@example.com"
+                  maxlength="100"
+                  required
+                  aria-describedby="email-error" />
+                <p id="email-error" class="field-error" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="phone" class="field-label">رقم الموبايل / واتساب <span class="text-rose-600" aria-hidden="true">*</span></label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  class="field text-left"
+                  dir="ltr"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="01012345678"
+                  maxlength="16"
+                  required
+                  aria-describedby="phone-error" />
+                <p id="phone-error" class="field-error" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="message" class="field-label">عندك استفسار؟ <span class="text-xs font-normal text-muted">(اختياري)</span></label>
+                <textarea id="message" name="message" rows="4" class="field resize-none" maxlength="500" placeholder="اكتب سؤالك هنا…" aria-describedby="message-count"></textarea>
+                <p id="message-count" class="mt-1 text-end text-[11px] text-muted" dir="ltr">0 / 500</p>
+              </div>
+              <!-- Honeypot (anti-spam) -->
+              <div class="absolute -start-[9999px]" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+
+              <button type="submit" id="submitBtn" class="btn-primary mt-1 w-full py-3.5 text-base disabled:cursor-not-allowed disabled:opacity-70">
+                <span class="btn-label">التسجيل الآن</span>
+                <svg class="spinner hidden h-5 w-5 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="3" opacity=".25" />
+                  <path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                </svg>
+              </button>
+              <p id="formNote" class="text-center text-[11px] text-muted">🔒 بياناتك في أمان ومش هنشاركها مع أي طرف تالت.</p>
+              <p id="formStatus" class="hidden rounded-xl border border-rose-500/40 bg-rose-500/10 p-3 text-center text-sm text-rose-700" role="alert"></p>
+            </form>
+
+            <div id="formSuccess" class="hidden py-10 text-center" role="status" aria-live="polite" tabindex="-1">
+              <div class="mx-auto grid h-16 w-16 place-items-center rounded-full bg-brand-green/15 text-3xl text-brand-green">✓</div>
+              <h3 class="mt-5 text-2xl font-black">تم استلام بياناتك!</h3>
+              <p class="mx-auto mt-2 max-w-sm text-sm text-slate-600">شكرًا <span id="successName" class="font-bold text-navy"></span> 🙌 فريقنا هيتواصل معاك قريب جدًا بكل التفاصيل.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="border-t border-line bg-white py-8 pb-24 text-xs text-muted md:pb-8">
+      <div class="wrap flex flex-wrap items-center justify-between gap-4">
+        <a href="#top" aria-label="EraaSoft — الرئيسية"><img src="assets/img/eraasoft-logo.webp" alt="EraaSoft" width="142" height="48" class="h-10 w-auto" loading="lazy" decoding="async" /></a>
+        <p dir="ltr">AI Automation & Agentic Systems Engineering · 65 Hours · 3 Levels · 3 Projects</p>
+        <p>© <span id="year">2026</span> EraaSoft — جميع الحقوق محفوظة</p>
+      </div>
+    </footer>
+
+    <!-- Mobile sticky CTA -->
+    <div id="mobileCta" class="fixed inset-x-0 bottom-0 z-40 translate-y-full border-t border-line bg-white/95 p-3 backdrop-blur-xl transition-transform duration-300 md:hidden">
+      <a href="#register" class="btn-primary w-full">سجّل اهتمامك الآن — مجانًا</a>
+    </div>
+  </body>
+</html>
