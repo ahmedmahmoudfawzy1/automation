@@ -225,9 +225,9 @@
     },
     email: v => {
       v = v.trim();
-      if (!v) return 'من فضلك اكتب بريدك الإلكتروني.';
+      if (!v) return 'اكتب الإيميل بتاعك.';
       if (!/^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(v) || v.includes('..'))
-        return 'البريد الإلكتروني غير صحيح، مثال: name@example.com';
+        return 'الإيميل مش مظبوط، اكتبه كده مثلًا: name@example.com';
       return '';
     },
     phone: v => {
@@ -235,7 +235,7 @@
       if (!p) return 'من فضلك اكتب رقم موبايلك.';
       const egypt = /^01[0125]\d{8}$/;          // 010 / 011 / 012 / 015 + 8 digits
       const intl = /^\+[1-9]\d{7,14}$/;         // E.164
-      if (!egypt.test(p) && !intl.test(p)) return 'رقم غير صحيح. مثال: 01012345678 أو ‎+201012345678';
+      if (!egypt.test(p) && !intl.test(p)) return 'الرقم مش مظبوط. اكتبه كده مثلًا: 01012345678 أو ‎+201012345678';
       return '';
     },
   };
